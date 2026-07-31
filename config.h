@@ -11,7 +11,7 @@ static int heightfactor = 14;
 static int xspacing = 1;
 static int yspacing = 1;
 static const char *defaultfonts[] = {
-	"JetbrainsMono Nerd Font:size=14:antialias=true:autohint=true"
+	"JetbrainsMono Nerd Font:size=12:antialias=true:autohint=true"
 };
 static const char *defaultcolors[SchemeLast][2] = {
 	/*                     fg          bg         */
